@@ -1,6 +1,7 @@
 # The Follower Count Myth: Why Instagram's Biggest Accounts Aren't the Most Engaging
 
 **200 accounts. 15.48 billion followers. 731.62 billion likes. One question: who actually earns engagement?**
+
 Ranks 1-24 average just 0.89% engagement. Ranks 100-149 average about 2.9%, more than three times higher.
 An end-to-end analysis of the 200 most-followed Instagram accounts using **Excel, MySQL, Python and Tableau**.
 
@@ -56,7 +57,7 @@ Heatmap by rank and country, influence score against engagement, and a boxplot b
 
 ---
 
-## 🛠️ How the project was built
+## How the project was built
 
 | Step | Tool | What was done |
 | --- | --- | --- |
@@ -79,7 +80,7 @@ The script is in [`sql/influencers_sql_project.sql`](sql/influencers_sql_project
 
 ---
 
-## 📁 Repository structure
+## Repository structure
 
 ```
 instagram-influencers-analysis/
@@ -92,7 +93,7 @@ instagram-influencers-analysis/
 └── report/      full written report
 ```
 
-## ▶️ Rerun the SQL
+## Rerun the SQL
 1. Open `sql/influencers_sql_project.sql` in MySQL Workbench.
 2. Run it part by part. Part 2 is manual: import `data/influencers_sql.csv` into the staging table with the Table Data Import Wizard.
 3. Check the sanity query: **200 rows, 62 Unknown countries, 8 NULL new-post values**.
@@ -101,7 +102,7 @@ The Tableau dashboards read the cleaned Excel file, not MySQL.
 
 ---
 
-## ⚠️ Notes and limitations
+## Notes and limitations
 - 62 accounts (31%) have no country and are left out of country charts.
 - Averages for countries with 1 to 3 accounts are not reliable.
 - Six accounts tie at influence score 91, so a Top 10 depends on the tie-break.
